@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23141417'/%3E%3Cpath d='M10 7h5v13h8v5H10z' fill='%23fff'/%3E%3C/svg%3E">
+<title>Leonel — Automatización y ciberseguridad</title>
+<meta name="description" content="Leonel: automatización, ciberseguridad, bases de datos e inteligencia artificial.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300..900&family=Caveat+Brush&display=swap" rel="stylesheet">
+<!-- Estilos en su propia carpeta -->
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<!-- Contenido principal: portada y laptop -->
+<main class="stage">
+  <h1 class="solo-lector">Leonel: automatización y ciberseguridad</h1>
+  <div class="frame" id="frame">
+    <svg class="wm pre" aria-hidden="true"></svg>
+    <img class="person pre" id="person" alt="Retrato de Leonel con traje oscuro y corbata vino">
+    <div class="shade"></div>
+    <div class="badge pre" id="badge"><div class="swing">
+      <img class="strap" src="img/correa.webp" alt=""><img class="hook" alt="">
+      <div class="card"><div class="slot"></div>
+        <div class="in">
+          <h2>CARNET DEV<span class="chip"></span></h2><div class="role" data-k="role"></div>
+          <div class="ph"></div><div class="nm" id="cardName"></div><div class="rows" id="cardRows"></div>
+        </div>
+      </div>
+      <div class="hit"></div>
+    </div></div>
+    <div class="script pre" data-k="script"></div>
+  </div>
+
+  <div class="lap" id="lap"><div class="lap-body" id="lapBody">
+    <div class="lap-glow"></div><div class="lap-shadow"></div>
+    <img class="caseplate" id="caseplate" alt="">
+    <div class="screen" id="screen" aria-hidden="true">
+<!-- Pantallas de la laptop (894×605). data-a = animación, data-d = momento en ms -->
+      <!-- Las tres primeras son un video con textos encima. data-h = momento en que el texto se va -->
+      <!-- 1 · Ciberseguridad: ataque hacia Lima y escudo -->
+      <div class="scene s-sec" data-loop="16000">
+        <video src="video/ciberseguridad.mp4" poster="video/ciberseguridad.jpg" data-foto="13" muted playsinline preload="none" tabindex="-1"></video>
+        <div class="vz big azul" data-a="in" data-d="200" data-h="2500">Red<br>vigilada</div>
+        <div class="vz big rojo" data-a="in" data-d="2600" data-h="9800">Ataque<br>en curso</div>
+        <div class="vz big verde" data-a="in" data-d="10000">Ataque<br>bloqueado</div>
+        <div class="vz hechos">
+          <div class="rojo" data-a="in" data-d="4000">Puerto 3306 expuesto</div>
+          <div data-a="in" data-d="7000">Lo cierro en el firewall</div>
+          <div class="verde" data-a="in" data-d="10900">Verificado con Nmap</div>
+        </div>
+      </div>
+
+      <!-- 2 · Automatización: el flujo recibe correos, los revisa y actúa solo. Lo anima drawFlujo() -->
+      <div class="scene s-auto" data-loop="15000">
+        <div class="top"><b>Respuesta a alertas</b><span class="sw">Activo</span><em id="fEstado">En marcha</em></div>
+        <div class="vista"><div class="flujo" id="flujo">
+          <canvas width="1788" height="820"></canvas>
+          <div class="nd" id="n0" style="left:48px;top:148px;--c:#ff3b30"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg><b>Correo</b><small>38 nuevos</small></div>
+          <div class="nd" id="n1" style="left:224px;top:148px;--c:#ffb800"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><b>Python</b><small>Lee cada uno</small></div>
+          <div class="nd" id="n2" style="left:400px;top:148px;--c:#9b5cff"><svg viewBox="0 0 24 24"><path d="M12 3l9 9-9 9-9-9zM12 9v3.5M12 15.4v.2"/></svg><b>¿Es grave?</b><small>3 de 38</small></div>
+          <div class="nd" id="n3" style="left:588px;top:14px;--c:#1e90ff"><svg viewBox="0 0 24 24"><path d="M4 6c0-4 16-4 16 0v12c0 4-16 4-16 0zM4 6c0 4 16 4 16 0M4 12c0 4 16 4 16 0"/></svg><b>Guardar</b><small>SQL Server</small></div>
+          <div class="nd" id="n4" style="left:588px;top:148px;--c:#ff3b30"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM9 12l2 2 4-4"/></svg><b>Bloquear IP</b><small>Firewall</small></div>
+          <div class="nd" id="n5" style="left:588px;top:282px;--c:#00b8f0"><svg viewBox="0 0 24 24"><path d="M21 4L3 11l6 2.5L18 7l-7 8v5l3-3.5 4 2.5z"/></svg><b>Avisarme</b><small>Celular</small></div>
+          <div class="nd" id="n6" style="left:764px;top:148px;--c:#12c971"><svg viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM9 12h6M9 16h6"/></svg><b>Informe</b><small>PDF listo</small></div>
+        </div></div>
+        <div class="bandeja">
+          <div class="correo"><b>Premios Ya</b><span>Ganaste, confirma tu clave</span><i class="mal" data-a="pop" data-d="3600">Grave</i></div>
+          <div class="correo"><b>Biblioteca</b><span>Tu reserva está lista</span><i class="bien" data-a="pop" data-d="3900">Normal</i></div>
+          <div class="correo"><b>Soporte 365</b><span>Abre factura.exe</span><i class="mal" data-a="pop" data-d="4200">Grave</i></div>
+        </div>
+        <div class="aviso" data-a="in" data-d="8300"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM9 12l2 2 4-4"/></svg><div><b>3 ataques frenados</b><span>IP bloqueada. Informe listo.</span></div><time>ahora</time></div>
+      </div>
+
+      <!-- 3 · Bases de datos: la consulta encuentra el servidor con más alertas -->
+      <div class="scene s-db" data-loop="12000">
+        <video src="video/bases-de-datos.mp4" poster="video/bases-de-datos.jpg" data-foto="8" muted playsinline preload="none" tabindex="-1"></video>
+        <div class="vz big azul" data-a="in" data-d="200" data-h="5000">Buscando en<br>2 752 eventos</div>
+        <div class="vz big rojo" data-a="in" data-d="5200">servidor-01<br>necesita atención</div>
+        <div class="consulta">
+          <pre class="sql"><div data-a="type" data-d="500"><u>SELECT</u> equipo, <s>COUNT</s>(*) <u>AS</u> alertas</div><div data-a="type" data-d="1600"><u>FROM</u> eventos <u>GROUP BY</u> equipo</div><div data-a="type" data-d="2600"><u>ORDER BY</u> alertas <u>DESC</u>;</div></pre>
+          <div class="fila rojo" data-a="in" data-d="5200"><span>servidor-01</span><i data-a="grow" data-d="5400"></i><b>1 284</b></div>
+          <div class="fila" data-a="in" data-d="5500"><span>web-02</span><i data-a="grow" data-d="5700" style="width:57%"></i><b>731</b></div>
+          <div class="fila" data-a="in" data-d="5800"><span>caja-04</span><i data-a="grow" data-d="6000" style="width:32%"></i><b>412</b></div>
+        </div>
+      </div>
+
+      <!-- 4 · Inteligencia artificial: agentes que predicen una inundación y avisan a las casas -->
+      <div class="scene s-ai" data-loop="17000">
+        <video src="video/inteligencia-artificial.mp4" poster="video/inteligencia-artificial.jpg" data-foto="14.5" muted playsinline preload="none" tabindex="-1"></video>
+        <div class="vz big" data-a="in" data-d="200" data-h="6800">4 agentes de IA<br><span class="azul">vigilan el río</span></div>
+        <div class="vz big" data-a="in" data-d="6900" data-h="11500"><span class="rojo">El río va a crecer<br>en 6 horas</span></div>
+        <div class="vz big" data-a="in" data-d="11600"><span class="verde">Todos avisados<br>a tiempo</span></div>
+        <div class="ags">
+          <div class="ag" style="--c:#4db5ff"><b>Investigador</b><span>10 años de lluvias</span><p><i data-a="load" data-d="300"></i></p><em data-a="pop" data-d="2650"></em></div>
+          <div class="ag" style="--c:#c08bff"><b>Programador</b><span>Modelo del río</span><p><i data-a="load" data-d="2000"></i></p><em data-a="pop" data-d="4350"></em></div>
+          <div class="ag" style="--c:#ffc93c"><b>Probador</b><span>Crecidas reales</span><p><i data-a="load" data-d="3700"></i></p><em data-a="pop" data-d="6050"></em></div>
+          <div class="ag" style="--c:#2bf08f"><b>Revisor</b><span>Errores y riesgos</span><p><i data-a="load" data-d="5400"></i></p><em data-a="pop" data-d="7750"></em></div>
+        </div>
+        <div class="vz cuenta"><span>Casas en riesgo<b class="rojo" id="nCasas">0</b></span></div>
+        <div class="yo" data-a="in" data-d="10600"><b>Leonel aprobó el aviso</b><span>La decisión final es humana</span></div>
+      </div>
+    </div>
+  </div></div>
+</main>
+
+<!-- Botones y ventanas que van encima -->
+<div class="ui">
+  <svg class="wm m-only m-wm pre" aria-hidden="true"></svg>
+  <div class="m-only m-badge" id="mBadge"></div>
+  <div class="script m-only m-script pre" data-k="script" aria-hidden="true"></div>
+
+  <!-- Botones principales -->
+  <header>
+    <nav class="nav" aria-label="Principal">
+      <button class="tag pre" id="tWork">habilidades</button>
+      <span class="gap"></span>
+      <button class="logo" id="logo" data-k="name"></button>
+      <button class="tag pre" id="tAbout">sobre mí</button>
+      <a class="tag pre" href="contacto.html">contacto</a>
+    </nav>
+  </header>
+
+  <footer class="hint pre" id="hint"><i></i>Desliza para ver lo que hago</footer>
+
+  <div class="panel-wrap" id="panelWrap">
+    <section class="win panel" id="panel" aria-live="polite">
+      <div class="bar"><span>Habilidades</span><span class="chip" id="pChip"></span><span id="pNum"></span></div>
+      <div class="in">
+        <h2 id="pTitle"></h2><p id="pText"></p><div class="rows" id="pRows"></div>
+        <div class="steps">
+          <button class="prev" id="prev"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span id="prevL">Anterior</span></button>
+          <button class="next" id="next">Siguiente<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<dialog class="win about" id="about" aria-labelledby="abTitle">
+  <div class="bar"><span>Perfil</span><button id="abClose" aria-label="Cerrar"><svg viewBox="0 0 12 12"><path d="M1 1l10 10M11 1L1 11"/></svg></button></div>
+  <div class="in"><h2 id="abTitle"></h2><p id="abText"></p><div id="abRows"></div></div>
+</dialog>
+
+<!-- Programación en su propia carpeta -->
+<script src="js/inicio.js"></script>
+</body>
+</html>

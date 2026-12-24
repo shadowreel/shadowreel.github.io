@@ -1,0 +1,10 @@
+# Solo se publica lo que está en esta lista; todo lo demás queda en la PC
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/contacto.html
+!/css/
+!/js/
+!/img/
+!/video/
